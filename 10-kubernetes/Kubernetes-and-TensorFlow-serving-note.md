@@ -1,6 +1,5 @@
 # Kubernetes and TensorFlow Serving
 
-## Machine Learning Zoomcamp 2026 — Module 10
 
 ### Overview
 
@@ -261,11 +260,6 @@ The module also introduced the importance of separating preprocessing from model
 
 These concepts provide a foundation for deploying more complex machine learning systems in the future.
 
----
-
-## Acknowledgment
-
-This learning note is based on **Machine Learning Zoomcamp 2026**, organized by DataTalks.Club.
 
 The homework uses the lead-scoring API and Kubernetes configuration provided in the course materials.
 
